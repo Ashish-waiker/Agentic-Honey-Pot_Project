@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+joblib
+scikit-learn
+groq
+
